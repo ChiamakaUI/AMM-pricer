@@ -1,0 +1,5 @@
+Build a constant-product AMM calculator:
+* Generic over numeric types using num-traits
+* Traits for different pricing curves (ConstantProduct, StableSwap)
+* Proper error handling for edge cases (zero liquidity, overflow)
+* Unit tests with property-based testing using proptest
