@@ -1,6 +1,6 @@
 use thiserror::Error;
 
-#[derive(Debug, Error)]
+#[derive(Debug, Error, PartialEq)]
 pub enum AmmError {
     #[error("Zero liquidity in pool")]
     ZeroLiquidity,
