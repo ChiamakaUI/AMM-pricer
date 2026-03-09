@@ -259,8 +259,6 @@ mod tests {
             .calculate_invariant(1_000_000u128, 1_000_000u128)
             .unwrap();
 
-        // For a balanced 2-coin pool, D should be very close to x + y,
-        // and with this implementation it should equal 2_000_000.
         assert_eq!(d, 2_000_000u128);
     }
 
